@@ -1,2 +1,2 @@
 # nvim_config
-fdsfs
+fsdfds
